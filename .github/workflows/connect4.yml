@@ -30,9 +30,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Retry loop: if another move was pushed meanwhile, replay on top of it.
+          git config http.version HTTP/1.1
           done_ok=0
           for attempt in 1 2 3 4 5; do
-            git fetch origin main
+            if ! git fetch origin main; then
+              echo "Fetch failed, retrying ($attempt)..."
+              sleep $((attempt * 3))
+              continue
+            fi
             git reset --hard origin/main
             python game/play.py "$RUNNER_TEMP/reply.md"
             if git diff --quiet; then
