@@ -1,10 +1,22 @@
 {
-  "total_moves": 0,
+  "total_moves": 1,
   "games_played": 0,
   "human_wins": 0,
   "ai_wins": 0,
   "draws": 0,
   "shortest_human_win": null,
-  "players": {},
-  "recent": []
+  "players": {
+    "dacos-tadev": {
+      "moves": 1,
+      "wins": 0
+    }
+  },
+  "recent": [
+    {
+      "player": "dacos-tadev",
+      "col": 4,
+      "game": 1,
+      "date": "2026-12-08"
+    }
+  ]
 }
