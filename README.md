@@ -58,6 +58,37 @@ I'm a **Junior Web Developer** studying the **Higher Technical Degree in Web App
   <img src="https://streak-stats.demolab.com/?user=dacos-tadev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dacos-tadev/dacos-tadev/output/github-snake-dark.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/dacos-tadev/dacos-tadev/output/github-snake.svg" />
+  </picture>
+</p>
+
+<!-- CONNECT4:START -->
+### 🎮 Connect Four — can you beat my AI?
+
+Click a column number to drop a 🔴. A **GitHub Action** runs my Python engine, a **minimax AI with alpha-beta pruning** (depth 5) answers with 🟡, and this README rewrites itself in ~30 seconds. Anyone can play — every move counts for the community.
+
+**Game 1** · Moves this game: **0** · It's your turn 🔴
+
+| [**1**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C1&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**2**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C2&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**3**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C3&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**4**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C4&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**5**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C5&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**6**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C6&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) | [**7**](https://github.com/dacos-tadev/dacos-tadev/issues/new?title=c4%7Cdrop%7C7&body=Just%20click%20%2A%2ACreate%2A%2A%20%E2%80%94%20no%20need%20to%20write%20anything.%20Your%20move%20is%20processed%20in%20~30%20s.) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+#### 📊 Game stats
+
+| 🕹️ Total moves | 🏁 Games | 🧑 Human wins | 🤖 AI wins | 🤝 Draws | 🎯 AI win rate | ⚡ Fastest human win | 👥 Players |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 0 | 0 | 0 | 0 | 0 | — | — | 0 |
+
+<!-- CONNECT4:END -->
+
 ---
 
 ### 📫 Contact Me
@@ -66,10 +97,12 @@ I'm a **Junior Web Developer** studying the **Higher Technical Degree in Web App
   <a href="https://www.linkedin.com/in/diego-andres-da-costa-arroyo" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:ddacostaarroyo@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ddacostaarroyo@gmail.com&su=Hi%20Diego%20-%20from%20your%20GitHub%20profile" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://github.com/dacos-tadev" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
+
+📧 <code>ddacostaarroyo@gmail.com</code>

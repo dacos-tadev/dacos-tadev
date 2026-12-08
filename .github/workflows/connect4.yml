@@ -1,0 +1,68 @@
+name: Connect Four
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'c4|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Play move and update README
+        env:
+          # Untrusted input: passed via env, never interpolated into the script.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Retry loop: if another move was pushed meanwhile, replay on top of it.
+          done_ok=0
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python game/play.py "$RUNNER_TEMP/reply.md"
+            if git diff --quiet; then
+              echo "No changes (invalid move)."
+              done_ok=1
+              break
+            fi
+            git add README.md game/state.json game/stats.json
+            git commit -m "🎮 Connect Four: move by @$ISSUE_AUTHOR"
+            if git push origin HEAD:main; then
+              done_ok=1
+              break
+            fi
+            echo "Push rejected, retrying ($attempt)..."
+            sleep $((attempt * 3))
+          done
+          if [ "$done_ok" -ne 1 ]; then
+            echo "⚠️ Too many simultaneous moves, yours could not be saved. Please try again." > "$RUNNER_TEMP/reply.md"
+            exit 1
+          fi
+
+      - name: Reply and close issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ -f "$RUNNER_TEMP/reply.md" ]; then
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/reply.md"
+          else
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "⚠️ Something went wrong processing your move. Please try again."
+          fi
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"

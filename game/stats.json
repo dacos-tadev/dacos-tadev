@@ -1,0 +1,10 @@
+{
+  "total_moves": 0,
+  "games_played": 0,
+  "human_wins": 0,
+  "ai_wins": 0,
+  "draws": 0,
+  "shortest_human_win": null,
+  "players": {},
+  "recent": []
+}
