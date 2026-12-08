@@ -1,4 +1,4 @@
-# <p align="center">[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=23&pause=1000&color=B207FF&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+Diego!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!)](https://git.io/typing-svg)</p>
+# <p align="center">[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=23&pause=1000&color=B207FF&center=true&vCenter=true&width=480&lines=Hi+there%2C+I'm+Diego!+%F0%9F%91%8B;Junior+Web+Developer+%7C+DAW+Student;Backend+%2B+AI+enthusiast)](https://github.com/DenverCoder1/readme-typing-svg)</p>
 
 <p align="center">
 <img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/e5840852-00a6-4ab5-a022-bd58cf20bccd" />
@@ -11,11 +11,12 @@
 ---
 
 ### 🔭 About Me
-I am a **Software Development student (DAW)** currently finishing my first year. My career roadmap is clear: building solid Fullstack foundations to eventually transition into **Cloud Architecture**. I'm obsessed with efficiency, scalability, and clean code.
+I'm a **Junior Web Developer** studying the **Higher Technical Degree in Web Application Development (DAW)** — bilingual programme at IES Clara del Rey, Madrid. I combine strong analytical thinking and a focus on code quality with a background **leading teams of up to 20 people** in high-pressure logistics environments, so I bring a results- and efficiency-driven mindset from day one.
 
-- 🛠️ **Current Focus:** Advanced Java & Cloud Infrastructure.
-- ☁️ **Future Goal:** AWS Certified Solutions Architect.
-- 🐧 **OS:** Daily Linux user (Bash lover).
+- 🛠️ **Current Focus:** Backend development & AI integration (PyTorch, vector databases).
+- ☁️ **Learning:** Cloud technologies on **AWS**.
+- 🐧 **OS:** Comfortable on both Linux and Windows (Bash & PowerShell).
+- 🌍 **Languages:** Spanish (native) · English B2 (Cambridge).
 
 ---
 
@@ -24,14 +25,16 @@ I am a **Software Development student (DAW)** currently finishing my first year.
 <table border="0">
   <tr>
     <td width="60%" valign="top">
-      
+
 | Category | Tools & Languages |
 | :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)|
-| **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Backend & DB** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
-| **DevOps & Cloud** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white) |
-| **Build & QA** | ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) ![Testing](https://img.shields.io/badge/-Debugging-4CAF50?style=flat-square) |
+| **Languages** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![XML](https://img.shields.io/badge/-XML-005FAD?style=flat-square&logo=xml&logoColor=white) |
+| **Backend & DB** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![Vector DBs](https://img.shields.io/badge/-Vector%20DBs-6A1B9A?style=flat-square) |
+| **AI** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/-Prompt%20Engineering-B207FF?style=flat-square) |
+| **DevOps & Cloud** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+| **Build & QA** | ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) ![JUnit5](https://img.shields.io/badge/-JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white) ![Testing](https://img.shields.io/badge/-Debugging-4CAF50?style=flat-square) |
+| **Tools & OS** | ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=white) |
 
  </td>
     <td width="40%" align="center" valign="middle">
@@ -46,15 +49,13 @@ I am a **Software Development student (DAW)** currently finishing my first year.
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Quantum Project** | Currently existing in superposition between "done" and "never gonna happen". Come back later, maybe. | Hope, Dreams & Copious Amounts of Coffee | [View Repo](#) |
-| **World Domination Planner** | Step 1: Learn to code. Step 2: ??? Step 3: World domination. Currently stuck on step 1.5. | List of useless steps | [View Repo](#) |
-| **Loading...** | This project is loading. Estimated time remaining: somewhere between "soon" and "when pigs fly". Please stand by. | Error404 | [View Repo](#) |
-| **Under Construction Zone**| Hard hat required. This project is actively under construction. Watch your step — falling bugs may drop at any moment. | Helmet | [View Repo](#) |
+| **🎢 Amusement Park Manager** | Desktop CRUD app to manage a theme park's rides: live search & filters, CSV export and statistics. Hot-swaps between **MySQL** and **ObjectDB** without touching the UI thanks to the DAO pattern. | Java 17 · Swing (MVC) · MySQL · HikariCP · ObjectDB (JPA) · JUnit 5 · Maven | [View Repo](https://github.com/dacos-tadev/primer-crud-parque-atracciones-java) |
+| **🍔 IndesIAHack 2026 — RBE Challenge** | Hackathon prototype for Restaurant Brands Europe: detects sales anomalies and persistent trend changes, ranks alerts by impact and explains them for business users through a hybrid statistics + AI pipeline. | Python · pandas · AI model · HTML · CSS · JS | 🚧 Repo coming soon |
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dacos-tadev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=dacos-tadev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -62,10 +63,13 @@ I am a **Software Development student (DAW)** currently finishing my first year.
 ### 📫 Contact Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/diego-andrés-da-costaarroyo" target="_blank">
+  <a href="https://www.linkedin.com/in/diego-andres-da-costa-arroyo" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:ddacostaarroyo@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/dacos-tadev" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
