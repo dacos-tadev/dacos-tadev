@@ -50,7 +50,7 @@ I'm a **Junior Web Developer** studying the **Higher Technical Degree in Web App
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **🎢 Amusement Park Manager** | Desktop CRUD app to manage a theme park's rides: live search & filters, CSV export and statistics. Hot-swaps between **MySQL** and **ObjectDB** without touching the UI thanks to the DAO pattern. | Java 17 · Swing (MVC) · MySQL · HikariCP · ObjectDB (JPA) · JUnit 5 · Maven | [View Repo](https://github.com/dacos-tadev/primer-crud-parque-atracciones-java) |
-| **🍔 IndesIAHack 2026 — RBE Challenge** | Hackathon prototype for Restaurant Brands Europe: detects sales anomalies and persistent trend changes, ranks alerts by impact and explains them for business users through a hybrid statistics + AI pipeline. | Python · pandas · AI model · HTML · CSS · JS | 🚧 Repo coming soon |
+| **🍔 Sales Anomaly Radar — IndesIAHack 2026** | Hackathon prototype for Restaurant Brands Europe (Burger King, Popeyes, Tim Hortons): detects daily sales anomalies and trend changes across 541 restaurants and 3 channels, cross-checks every alert with a statistical layer and explains it through a generative-AI assistant whose output is strictly validated (no invented figures). Web dashboard with map, charts and weekly report. | Python · pandas · scikit-learn (gradient boosting) · Claude API · HTML · CSS · JS · unittest | [View Repo](https://github.com/dacos-tadev/radar-ventas-anomalias) |
 
 ---
 
